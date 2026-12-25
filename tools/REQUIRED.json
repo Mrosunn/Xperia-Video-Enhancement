@@ -1,0 +1,48 @@
+{
+  "local": [
+    {
+      "level": 0,
+      "method": 0,
+      "name": "lib/arm64-v8a/libivsony.so",
+      "payload": "fe19201fa60fbcb2fa3e9b7ca173f1024ee264cac3358bab18b86d46ca66bda1",
+      "sha256": "fe19201fa60fbcb2fa3e9b7ca173f1024ee264cac3358bab18b86d46ca66bda1"
+    },
+    {
+      "level": 0,
+      "method": 0,
+      "name": "lib/arm64-v8a/libSonyDisplayProperties.so",
+      "payload": "6a7a079fa7d8ce311cefd7a2d6ab8c0bd2dc096e27056ffa36b482f850da2b6f",
+      "sha256": "6a7a079fa7d8ce311cefd7a2d6ab8c0bd2dc096e27056ffa36b482f850da2b6f"
+    },
+    {
+      "level": 0,
+      "method": 0,
+      "name": "lib/arm64-v8a/libbase.so",
+      "payload": "8802a79d9d4ea05326e3d766a984b8f4c146ba0005ab2e0b03de99fe176584a7",
+      "sha256": "8802a79d9d4ea05326e3d766a984b8f4c146ba0005ab2e0b03de99fe176584a7"
+    },
+    {
+      "level": 0,
+      "method": 0,
+      "name": "lib/arm64-v8a/libc++.so",
+      "payload": "1f5be66cc40e90278421d34be611d97734bf7708fab23dbeb4fdf1c27663ca7b",
+      "sha256": "1f5be66cc40e90278421d34be611d97734bf7708fab23dbeb4fdf1c27663ca7b"
+    },
+    {
+      "level": 0,
+      "method": 0,
+      "name": "lib/arm64-v8a/libexpat.so",
+      "payload": "d97ba3981d5619af35e8c51e0c412202df36f8e733f822ae81e63d18d762d275",
+      "sha256": "d97ba3981d5619af35e8c51e0c412202df36f8e733f822ae81e63d18d762d275"
+    },
+    {
+      "level": 0,
+      "method": 0,
+      "name": "lib/arm64-v8a/libcutils.so",
+      "payload": "d8d2331475a1924f4b10febfc44e5875320db11a712b583cfaccc7e26287160d",
+      "sha256": "d8d2331475a1924f4b10febfc44e5875320db11a712b583cfaccc7e26287160d"
+    }
+  ],
+  "name": "XperiaVideoEnhancement-2.9.159-extra.apk",
+  "sha256": "f9b244bb0b0311c4d2cb756fca0016f60f4a80a8a14c29a3aaa397c77298515d"
+}

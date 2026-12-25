@@ -1,0 +1,14 @@
+{
+  "android": 13,
+  "assets": {
+    "SHA256SUMS": "1b7e2143f27ebe94f5c13e690769aaa12e73bf286d2eedb84de09ac72ea3b0f1",
+    "Xperia-Video-Enhancement-2.9.159-extra-kit.zip": "1d8da8614e0c273c563d9a69054e3f275ff5f7518fba8d0ba46b1f84cdedeba1",
+    "assemble.py": "6e7278939744e50ccfbd3313f876878d3c2e7a43c12499b1c8dcabcfc71c3d57"
+  },
+  "author": "MroSung",
+  "device": "XQ-BC72",
+  "firmware": "61.2.G.0.72A",
+  "package_id": "com.xperia.videoenhancementplus",
+  "project": "Xperia-Video-Enhancement",
+  "version": "2.9.159-extra"
+}
